@@ -6,7 +6,7 @@ export const SITE_CONFIG = {
     "Busana harian produksi UMKM lokal — potongan rapi, bahan nyaman, dan tahan lama.",
   locationLabel: "Atelier Lokal · Indonesia",
   studentName: process.env.NEXT_PUBLIC_STUDENT_NAME || "[Mohamad Dendy Herfansya]",
-  studentNim: process.env.NEXT_PUBLIC_STUDENT_NIM || "[241011700431]",
+  studentNim: process.env.NEXT_PUBLIC_STUDENT_NIM || "241011700431",
 } as const;
 
 export function getAttributionText(): string {
